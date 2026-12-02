@@ -1,2 +1,2 @@
-Environment: development
+Environment: staging
 Version: 1.0
