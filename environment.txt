@@ -1,2 +1,2 @@
-Environment: development
+Environment: production
 Version: 1.0
