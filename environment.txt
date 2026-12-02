@@ -1,2 +1,4 @@
 Environment: staging
+Environment: production
+ production-config
 Version: 1.0
